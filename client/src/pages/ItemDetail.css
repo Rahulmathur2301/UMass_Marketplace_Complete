@@ -1,0 +1,157 @@
+.item-detail-page {
+    padding-top: var(--spacing-lg);
+    padding-bottom: var(--spacing-xl);
+}
+
+.back-btn {
+    margin-bottom: var(--spacing-md);
+    padding-left: 0;
+}
+
+.item-detail-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 3rem;
+}
+
+@media (max-width: 768px) {
+    .item-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+.item-images {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: white;
+    border: 1px solid var(--color-border);
+}
+
+.main-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-height: 500px;
+    object-fit: contain;
+}
+
+.detail-title {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.detail-price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 1.5rem;
+}
+
+.detail-meta {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.meta-tag {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: var(--color-bg-input);
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-full);
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+.detail-description {
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.detail-description h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.seller-card {
+    background-color: white;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.seller-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.seller-avatar {
+    width: 48px;
+    height: 48px;
+    background-color: var(--color-bg-input);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+}
+
+.seller-info-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.seller-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.verified-badge {
+    font-size: 0.8rem;
+    color: var(--color-success);
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.fee-disclaimer {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    text-align: center;
+    margin-top: 0.75rem;
+}
+
+.contact-info-box {
+    background: #f9f9f9;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    text-align: center;
+}
+
+.fee-notice {
+    font-size: 0.9rem;
+    color: #856404;
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    padding: 0.5rem;
+    border-radius: var(--radius-sm);
+    margin: 1rem 0;
+    display: flex;
+    align-items: start;
+    gap: 0.5rem;
+    text-align: left;
+}
+
+.loading-state,
+.error-state {
+    text-align: center;
+    padding: 4rem;
+    font-size: 1.2rem;
+    color: var(--color-text-muted);
+}

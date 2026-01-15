@@ -1,0 +1,106 @@
+.marketplace-page {
+    padding-top: var(--spacing-xl);
+    padding-bottom: var(--spacing-xl);
+}
+
+.marketplace-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.marketplace-controls {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+    flex-wrap: wrap;
+}
+
+.search-bar {
+    display: flex;
+    gap: var(--spacing-xs);
+    flex: 1;
+    min-width: 300px;
+}
+
+.search-input {
+    /* Target generic input wrapper styles override if needed */
+    flex: 1;
+    margin-bottom: 0;
+    /* Remove default margin */
+}
+
+.search-input .input-wrapper {
+    margin-bottom: 0;
+}
+
+.search-btn {
+    border-radius: var(--radius-md);
+}
+
+.filters {
+    min-width: 200px;
+}
+
+.category-select {
+    margin-bottom: 0;
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.item-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 0.25rem;
+}
+
+.item-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.item-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.item-seller {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    border-top: 1px solid var(--color-border);
+    padding-top: 0.5rem;
+    margin-top: auto;
+}
+
+.loading,
+.no-items,
+.error-msg {
+    text-align: center;
+    padding: 3rem;
+    color: var(--color-text-muted);
+    font-size: 1.2rem;
+    grid-column: 1 / -1;
+}
+
+.error-msg {
+    color: var(--color-error);
+}
